@@ -45,7 +45,7 @@ public class AppStartupListener implements ServletContextListener {
 
         EnfantDAO enfantDAO = new EnfantDAO();
         Enfant e1 = new Enfant("Benali", "Lina", LocalDate.of(2025, 11, 10), parent1);
-        Enfant e2 = new Enfant("Dupont", "Léo", LocalDate.of(2025, 9, 5), parent2);
+        Enfant e2 = new Enfant("Nahli", "Amine", LocalDate.of(2025, 9, 5), parent2);
         Enfant e3 = new Enfant("Benali", "Adam", LocalDate.of(2024, 6, 20), parent1);
         Enfant e4 = new Enfant("Dupont", "Emma", LocalDate.of(2023, 4, 15), parent2);
         enfantDAO.save(e1);
