@@ -7,6 +7,8 @@
 </head>
 <body>
     <h1>Projet 25 — Crèche : inscriptions et présences</h1>
-    <p>Application déployée avec succès (CP1 Maven).</p>
+    <p>
+        <a href="${pageContext.request.contextPath}/groupes">Accéder à la liste des groupes</a>
+    </p>
 </body>
 </html>
